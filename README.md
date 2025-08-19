@@ -1,0 +1,2 @@
+# chatgptBasics
+Environment for chatgpt
